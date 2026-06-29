@@ -1,0 +1,6 @@
+{
+  "name": "MeeMee Studio",
+  "description": "Keep your funniest ideas, captions, and posting flow in one place with Gemini AI support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
